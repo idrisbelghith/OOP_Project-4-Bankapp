@@ -1,0 +1,35 @@
+﻿  AddClientScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  bankappOOP.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  BankClient.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  BankUser.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  DeleteClientScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  FindClientScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  ListClientScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  MainMenuScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  TransectionScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  UpdateClientScreen.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  UserMenu.cpp
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(284,15): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\BankClient.h(296,16): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  Generating Code...
+  bankappOOP.vcxproj -> C:\Users\idris\source\repos\OOP exercice\BankappOOP\New folder\bankappOOP\x64\Debug\bankappOOP.exe
